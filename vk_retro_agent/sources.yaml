@@ -1,0 +1,9 @@
+sources:
+  - name: RetroRGB
+    url: https://www.retrorgb.com/feed
+  - name: Retro Dodo
+    url: https://retrododo.com/feed/
+  - name: Nintendo Life Retro
+    url: https://www.nintendolife.com/feeds/category/retro
+  - name: Indie Retro News
+    url: https://www.indieretronews.com/feeds/posts/default
